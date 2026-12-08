@@ -20,6 +20,6 @@ Empty C template for the STM32F407VGT6 Discovery board. No vendor libraries.
 ## New project from this template
 Click "Use this template" on GitHub, or:
 
-    gh repo create my-project --template <your-username>/stm32f407-starter --clone
+    gh repo create my-project --template <your-username>/stm32f407-starter --clone --private
 
 To add a source file, create it and add it to `SRCS` in the Makefile.
